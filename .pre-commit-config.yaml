@@ -33,7 +33,7 @@ repos:
         args: []
         types_or: [python, scons]
         additional_dependencies:
-          - packaging==26.3
+          - packaging==26.4
           - setuptools_scm==10.3.4
           - types-toml==0.10.8.20260518
 
